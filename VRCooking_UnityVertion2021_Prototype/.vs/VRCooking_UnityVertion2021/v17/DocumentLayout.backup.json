@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\KradStra\\Documents\\flies\\to work\\explica\u00E7\u00E3o vr\\Unity\\VRCooking_UnityVertion2021\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8905234C-37FF-516D-2298-4DD6D00279FA}|Assembly-CSharp.csproj|C:\\Users\\KradStra\\Documents\\flies\\to work\\explica\u00E7\u00E3o vr\\Unity\\VRCooking_UnityVertion2021\\assets\\scripts\\sandwichmaker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8905234C-37FF-516D-2298-4DD6D00279FA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\sandwichmaker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8905234C-37FF-516D-2298-4DD6D00279FA}|Assembly-CSharp.csproj|C:\\Users\\KradStra\\Documents\\flies\\to work\\explica\u00E7\u00E3o vr\\Unity\\VRCooking_UnityVertion2021\\assets\\scripts\\ingredientid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8905234C-37FF-516D-2298-4DD6D00279FA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ingredientid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8905234C-37FF-516D-2298-4DD6D00279FA}|Assembly-CSharp.csproj|c:\\users\\kradstra\\documents\\flies\\to work\\explica\u00E7\u00E3o vr\\unity\\vrcooking_unityvertion2021\\assets\\scripts\\spawningredientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8905234C-37FF-516D-2298-4DD6D00279FA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\spawningredientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8905234C-37FF-516D-2298-4DD6D00279FA}|Assembly-CSharp.csproj|C:\\Users\\KradStra\\Documents\\flies\\to work\\explica\u00E7\u00E3o vr\\Unity\\VRCooking_UnityVertion2021\\assets\\scripts\\delivery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8905234C-37FF-516D-2298-4DD6D00279FA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\delivery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8905234C-37FF-516D-2298-4DD6D00279FA}|Assembly-CSharp.csproj|C:\\Users\\KradStra\\Documents\\flies\\to work\\explica\u00E7\u00E3o vr\\Unity\\VRCooking_UnityVertion2021\\assets\\scripts\\animatehandoninput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8905234C-37FF-516D-2298-4DD6D00279FA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\animatehandoninput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8905234C-37FF-516D-2298-4DD6D00279FA}|Assembly-CSharp.csproj|C:\\Users\\KradStra\\Documents\\flies\\to work\\explica\u00E7\u00E3o vr\\Unity\\VRCooking_UnityVertion2021\\assets\\scripts\\trigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8905234C-37FF-516D-2298-4DD6D00279FA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\trigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8905234C-37FF-516D-2298-4DD6D00279FA}|Assembly-CSharp.csproj|C:\\Users\\KradStra\\Documents\\flies\\to work\\explica\u00E7\u00E3o vr\\Unity\\VRCooking_UnityVertion2021\\assets\\scripts\\platemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8905234C-37FF-516D-2298-4DD6D00279FA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\platemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SpawnIngredientes.cs",
+              "DocumentMoniker": "C:\\Users\\KradStra\\Documents\\flies\\to work\\explica\u00E7\u00E3o vr\\Unity\\VRCooking_UnityVertion2021\\Assets\\Scripts\\SpawnIngredientes.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SpawnIngredientes.cs",
+              "ToolTip": "C:\\Users\\KradStra\\Documents\\flies\\to work\\explica\u00E7\u00E3o vr\\Unity\\VRCooking_UnityVertion2021\\Assets\\Scripts\\SpawnIngredientes.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SpawnIngredientes.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T02:53:08.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IngredientId.cs",
+              "DocumentMoniker": "C:\\Users\\KradStra\\Documents\\flies\\to work\\explica\u00E7\u00E3o vr\\Unity\\VRCooking_UnityVertion2021\\Assets\\Scripts\\IngredientId.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\IngredientId.cs",
+              "ToolTip": "C:\\Users\\KradStra\\Documents\\flies\\to work\\explica\u00E7\u00E3o vr\\Unity\\VRCooking_UnityVertion2021\\Assets\\Scripts\\IngredientId.cs",
+              "RelativeToolTip": "Assets\\Scripts\\IngredientId.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T01:55:47.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SandwichMaker.cs",
+              "DocumentMoniker": "C:\\Users\\KradStra\\Documents\\flies\\to work\\explica\u00E7\u00E3o vr\\Unity\\VRCooking_UnityVertion2021\\Assets\\Scripts\\SandwichMaker.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SandwichMaker.cs",
+              "ToolTip": "C:\\Users\\KradStra\\Documents\\flies\\to work\\explica\u00E7\u00E3o vr\\Unity\\VRCooking_UnityVertion2021\\Assets\\Scripts\\SandwichMaker.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SandwichMaker.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T01:25:40.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PlateManager.cs",
+              "DocumentMoniker": "C:\\Users\\KradStra\\Documents\\flies\\to work\\explica\u00E7\u00E3o vr\\Unity\\VRCooking_UnityVertion2021\\Assets\\Scripts\\PlateManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlateManager.cs",
+              "ToolTip": "C:\\Users\\KradStra\\Documents\\flies\\to work\\explica\u00E7\u00E3o vr\\Unity\\VRCooking_UnityVertion2021\\Assets\\Scripts\\PlateManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlateManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T01:25:31.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delivery.cs",
+              "DocumentMoniker": "C:\\Users\\KradStra\\Documents\\flies\\to work\\explica\u00E7\u00E3o vr\\Unity\\VRCooking_UnityVertion2021\\Assets\\Scripts\\Delivery.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Delivery.cs",
+              "ToolTip": "C:\\Users\\KradStra\\Documents\\flies\\to work\\explica\u00E7\u00E3o vr\\Unity\\VRCooking_UnityVertion2021\\Assets\\Scripts\\Delivery.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Delivery.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAswCcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T01:25:05.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Trigger.cs",
+              "DocumentMoniker": "C:\\Users\\KradStra\\Documents\\flies\\to work\\explica\u00E7\u00E3o vr\\Unity\\VRCooking_UnityVertion2021\\Assets\\Scripts\\Trigger.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Trigger.cs",
+              "ToolTip": "C:\\Users\\KradStra\\Documents\\flies\\to work\\explica\u00E7\u00E3o vr\\Unity\\VRCooking_UnityVertion2021\\Assets\\Scripts\\Trigger.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Trigger.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T01:24:38.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AnimateHandOnInput.cs",
+              "DocumentMoniker": "C:\\Users\\KradStra\\Documents\\flies\\to work\\explica\u00E7\u00E3o vr\\Unity\\VRCooking_UnityVertion2021\\Assets\\Scripts\\AnimateHandOnInput.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\AnimateHandOnInput.cs",
+              "ToolTip": "C:\\Users\\KradStra\\Documents\\flies\\to work\\explica\u00E7\u00E3o vr\\Unity\\VRCooking_UnityVertion2021\\Assets\\Scripts\\AnimateHandOnInput.cs",
+              "RelativeToolTip": "Assets\\Scripts\\AnimateHandOnInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T17:30:21.103Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
